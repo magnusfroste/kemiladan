@@ -17,18 +17,23 @@ function tala(text) {
 /* ---------- faropiktogram, ritade i kod ---------- */
 const PIK = {
   frätande: () => `<g>
-    <rect x="14" y="18" width="52" height="10" rx="5" fill="#D6554A" transform="rotate(32 40 23)"/>
-    <rect x="14" y="34" width="52" height="10" rx="5" fill="#D6554A" transform="rotate(-32 40 39)"/>
-    <path d="M56 56 q6 10 0 16 q-6 -6 0 -16z" fill="#D6554A"/>
-    <path d="M34 60 q6 10 0 16 q-6 -6 0 -16z" fill="#D6554A"/>
-    <rect x="18" y="96" width="104" height="18" rx="9" fill="#C9A98A"/>
-    <path d="M52 96 q10 18 22 0" stroke="#FBF7EF" stroke-width="6" fill="none"/>
+    <rect x="22" y="10" width="14" height="44" rx="6" fill="#3A3733" transform="rotate(-50 29 32)"/>
+    <rect x="80" y="10" width="14" height="44" rx="6" fill="#3A3733" transform="rotate(-50 87 32)"/>
+    <path d="M48 52 q6 9 0 14 q-6 -5 0 -14z M50 72 q5 8 0 12 q-5 -4 0 -12z" fill="#3A3733"/>
+    <path d="M106 52 q6 9 0 14 q-6 -5 0 -14z M108 72 q5 8 0 12 q-5 -4 0 -12z" fill="#3A3733"/>
+    <path d="M18 92 h52 v16 h-52z" fill="#3A3733"/>
+    <path d="M40 92 q8 12 16 0z" fill="#FBF7EF"/>
+    <path d="M82 108 v-12 q0 -6 6 -6 h30 q6 0 6 6 v12z" fill="#3A3733"/>
+    <path d="M86 90 v-6 a3 3 0 0 1 6 0 v6 M94 90 v-8 a3 3 0 0 1 6 0 v8 M102 90 v-8 a3 3 0 0 1 6 0 v8 M110 90 v-6 a3 3 0 0 1 6 0 v6" fill="#3A3733"/>
+    <path d="M100 90 q6 10 12 0z" fill="#FBF7EF"/>
   </g>`,
   brandfarligt: () => `<g>
     <path d="M70 24 q22 26 18 46 q-2 20 -18 26 q-16 -6 -18 -26 q-2 -16 10 -30 q2 12 8 16 q6 -14 0 -32z" fill="#E08A2E"/>
     <path d="M70 62 q10 12 6 22 q-3 8 -6 10 q-4 -3 -6 -10 q-4 -10 6 -22z" fill="#FBF7EF"/>
   </g>`,
   giftigt: () => `<g>
+    <path d="M30 104 L110 76 M30 76 L110 104" stroke="#3A3733" stroke-width="9" stroke-linecap="round"/>
+    <g fill="#3A3733"><circle cx="28" cy="72" r="6"/><circle cx="24" cy="80" r="6"/><circle cx="112" cy="72" r="6"/><circle cx="116" cy="80" r="6"/><circle cx="28" cy="108" r="6"/><circle cx="24" cy="100" r="6"/><circle cx="112" cy="108" r="6"/><circle cx="116" cy="100" r="6"/></g>
     <path d="M70 22 q30 0 30 30 q0 18 -12 26 l6 16 h-48 l6 -16 q-12 -8 -12 -26 q0 -30 30 -30z" fill="#3A3733"/>
     <circle cx="58" cy="50" r="8" fill="#FBF7EF"/><circle cx="82" cy="50" r="8" fill="#FBF7EF"/>
     <path d="M64 74 h12 v14 h-12z" fill="#FBF7EF"/>
@@ -50,8 +55,8 @@ const PIK = {
 function piktoSvg(namn, storlek) {
   const s = storlek || 150;
   return `<svg viewBox="0 0 140 140" width="${s}" height="${s}" role="img" aria-label="${D.PIKTO[namn] || namn}">
-    <rect x="6" y="6" width="128" height="128" rx="10" fill="#FBF7EF" stroke="#D6554A" stroke-width="7"/>
-    <g transform="translate(0,10)">${PIK[namn]()}</g></svg>`;
+    <path d="M70 5 L135 70 L70 135 L5 70 Z" fill="#FBF7EF" stroke="#D6554A" stroke-width="7" stroke-linejoin="round"/>
+    <g transform="translate(70 70) scale(.68) translate(-70 -70)"><g transform="translate(0,10)">${PIK[namn]()}</g></g></svg>`;
 }
 
 /* ---------- behållare (nivå 1) ---------- */
@@ -77,8 +82,8 @@ const SIT = {
     <rect x="52" y="70" width="96" height="66" rx="10" fill="#8FA6B4"/>
     <rect x="58" y="76" width="84" height="16" rx="6" fill="#6E8B9C"/>
     <path d="M60 70 q40 -34 80 0" stroke="#6E6758" stroke-width="6" fill="none"/>
-    <rect x="66" y="40" width="20" height="34" rx="4" fill="#D6554A" transform="rotate(-10 76 57)"/>
-    <rect x="104" y="34" width="20" height="40" rx="4" fill="#3E7FA6" transform="rotate(10 114 54)"/>
+    <g transform="rotate(-10 76 57)"><rect x="66" y="40" width="20" height="34" rx="4" fill="#D6554A"/><rect x="71" y="32" width="10" height="10" rx="2" fill="#3A3733"/></g>
+    <g transform="rotate(10 114 54)"><rect x="104" y="34" width="20" height="40" rx="4" fill="#3E7FA6"/><rect x="109" y="26" width="10" height="10" rx="2" fill="#3A3733"/></g>
     <g fill="#9CCFE6" opacity=".9"><circle cx="96" cy="66" r="4"/><circle cx="112" cy="60" r="3"/></g>
   </g>`,
   munnen: () => `<g>
@@ -90,19 +95,19 @@ const SIT = {
   </g>`,
   ljus: () => `<g>
     <rect x="88" y="76" width="24" height="52" rx="4" fill="#F0E4C8"/>
-    <path d="M100 62 q10 12 0 18 q-10 -6 0 -18z" fill="#E8B94A"/>
-    <path d="M100 30 q10 18 0 26 q-10 -8 0 -26z" fill="#E08A2E" opacity=".9"/>
+    <path d="M100 76 v-6" stroke="#3A3733" stroke-width="3"/>
+    <path d="M100 38 q16 20 0 34 q-16 -14 0 -34z" fill="#E08A2E"/>
+    <path d="M100 54 q8 10 0 17 q-8 -7 0 -17z" fill="#F6D37A"/>
     <rect x="34" y="92" width="22" height="36" rx="4" fill="#D6554A" transform="rotate(-14 45 110)"/>
     <rect x="42" y="84" width="8" height="12" rx="2" fill="#3A3733"/>
-    <rect x="128" y="96" width="24" height="32" rx="4" fill="#7A5AA6" transform="rotate(12 140 112)"/>
+    <g transform="rotate(12 140 112)"><rect x="128" y="96" width="24" height="32" rx="4" fill="#7A5AA6"/><rect x="134" y="86" width="12" height="11" rx="2" fill="#3A3733"/></g>
   </g>`,
   vask: () => `<g>
     <rect x="30" y="60" width="140" height="18" rx="8" fill="#C9D3D9"/>
     <path d="M60 78 h80 v26 a14 14 0 0 1 -14 14 h-52 a14 14 0 0 1 -14 -14z" fill="#DCE5EA"/>
     <rect x="96" y="40" width="10" height="24" rx="4" fill="#8FA6B4"/>
     <path d="M106 44 h16 v8" stroke="#8FA6B4" stroke-width="6" fill="none"/>
-    <rect x="34" y="26" width="10" height="34" rx="4" fill="#8A5A33" transform="rotate(24 39 43)"/>
-    <path d="M44 62 q10 6 14 -2" stroke="#8A5A33" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <g transform="rotate(-28 50 46)"><rect x="45" y="12" width="10" height="34" rx="4" fill="#8A5A33"/><rect x="43" y="44" width="14" height="9" rx="2" fill="#A9B4BC"/><path d="M43 53 h14 l-2 14 q-5 4 -10 0z" fill="#7A5AA6"/></g>
     <g fill="#7A5AA6" opacity=".8"><circle cx="76" cy="92" r="5"/><circle cx="92" cy="100" r="4"/><circle cx="110" cy="94" r="3"/></g>
   </g>`,
   hink2: () => `<g>
@@ -127,8 +132,7 @@ const FOREMAL = {
     <rect x="58" y="56" width="84" height="84" rx="8" fill="#8FA6B4"/>
     <ellipse cx="100" cy="56" rx="42" ry="10" fill="#B7C7D1"/>
     <ellipse cx="100" cy="58" rx="32" ry="7" fill="#D6554A"/>
-    <rect x="42" y="24" width="10" height="46" rx="4" fill="#8A5A33" transform="rotate(20 47 47)"/>
-    <path d="M50 60 q12 4 16 -6" stroke="#8A5A33" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <g transform="rotate(-28 50 40)"><rect x="45" y="6" width="10" height="34" rx="4" fill="#8A5A33"/><rect x="43" y="38" width="14" height="9" rx="2" fill="#A9B4BC"/><path d="M43 47 h14 l-2 14 q-5 4 -10 0z" fill="#D6554A"/></g>
   </g>`,
   batteri: () => `<g>
     <rect x="46" y="58" width="46" height="76" rx="6" fill="#3A3733"/>
@@ -142,8 +146,9 @@ const FOREMAL = {
     <rect x="76" y="52" width="48" height="82" rx="8" fill="#4C8C6B"/>
     <rect x="92" y="36" width="16" height="18" rx="3" fill="#6E6758"/>
     <rect x="84" y="86" width="32" height="30" rx="4" fill="#FBF7EF"/>
-    <path d="M100 96 v14 M93 103 h14" stroke="#C9453D" stroke-width="4"/>
-    <path d="M56 120 q10 -14 20 -2 q-10 8 -20 2z" fill="#6E6758"/>
+    <path d="M100 112 v-14 M100 104 q-8 -2 -10 -10 q8 0 10 10 M100 100 q8 -2 10 -10 q-8 0 -10 10" stroke="#4C8C6B" stroke-width="3" fill="#4C8C6B"/>
+    <path d="M88 112 L112 90" stroke="#C9453D" stroke-width="4" stroke-linecap="round"/>
+    <path d="M56 134 v-14 M56 124 q-8 -2 -10 -10 q8 0 10 10 M56 120 q8 -2 10 -10 q-8 0 -10 10" stroke="#6E8B4A" stroke-width="3" fill="#6E8B4A"/>
   </g>`,
   diskvatten: () => `<g>
     <path d="M50 74 h100 v40 a18 18 0 0 1 -18 18 h-64 a18 18 0 0 1 -18 -18z" fill="#DCE5EA"/>
@@ -170,8 +175,8 @@ function scenHtml(f) {
       ${behallare(s.form, s.farg)}
       <rect x="72" y="84" width="72" height="70" rx="6" fill="#FBF7EF" stroke="#E3D9C7" stroke-width="2"/>
       <g transform="translate(78,90) scale(0.46)">
-        <rect x="6" y="6" width="128" height="128" rx="10" fill="#FBF7EF" stroke="#D6554A" stroke-width="8"/>
-        <g transform="translate(0,10)">${PIK[s.pikto]()}</g></g>
+        <path d="M70 5 L135 70 L70 135 L5 70 Z" fill="#FBF7EF" stroke="#D6554A" stroke-width="8" stroke-linejoin="round"/>
+        <g transform="translate(70 70) scale(.68) translate(-70 -70)"><g transform="translate(0,10)">${PIK[s.pikto]()}</g></g></g>
     </svg>`;
   }
   if (s.situation) return `<svg viewBox="0 0 200 170" role="img" aria-label="En situation i hemmet">${SIT[s.situation]()}</svg>`;
