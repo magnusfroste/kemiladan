@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Kemilådan">
+  <rect width="512" height="512" rx="112" fill="#2E7D4F"/>
+  <rect x="214" y="96" width="84" height="46" rx="14" fill="#FBF7EF"/>
+  <path d="M214 142 h84 v34 l30 52 v168 a26 26 0 0 1 -26 26 h-92 a26 26 0 0 1 -26 -26 v-168 l30 -52z" fill="#FBF7EF"/>
+  <path d="M256 214 l62 108 h-124z" fill="#D6554A"/>
+  <rect x="248" y="252" width="16" height="38" rx="8" fill="#FBF7EF"/>
+  <circle cx="256" cy="302" r="9" fill="#FBF7EF"/>
+</svg>
